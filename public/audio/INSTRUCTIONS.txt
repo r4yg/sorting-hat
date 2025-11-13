@@ -1,0 +1,17 @@
+AUDIO FILES NEEDED:
+
+Please download the following audio files from one of these sources:
+- soundboard.com/sb/sortinghat
+- 101soundboards.com (search "Harry Potter Sorting Hat")
+- voicy.network (search for each house name)
+
+Required files:
+1. gryffindor.mp3 - "GRYFFINDOR!" announcement
+2. hufflepuff.mp3 - "HUFFLEPUFF!" announcement
+3. ravenclaw.mp3 - "RAVENCLAW!" announcement
+4. slytherin.mp3 - "SLYTHERIN!" announcement
+5. thinking.mp3 - Hat thinking/hmm sound (optional)
+
+Name them exactly as shown above and place them in this directory.
+
+The app will work without audio files, but will be silent during sorting.
